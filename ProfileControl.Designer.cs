@@ -37,7 +37,11 @@
             this.lblProfileBirthday = new System.Windows.Forms.Label();
             this.btnProfileUpdate = new System.Windows.Forms.Button();
             this.btnLogOut = new System.Windows.Forms.Button();
+            this.panelProfileName = new System.Windows.Forms.Panel();
+            this.panelProfileEmail = new System.Windows.Forms.Panel();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxProfileImage)).BeginInit();
+            this.panelProfileName.SuspendLayout();
+            this.panelProfileEmail.SuspendLayout();
             this.SuspendLayout();
             // 
             // pictureBoxProfileImage
@@ -52,16 +56,16 @@
             // 
             // txtProfileName
             // 
-            this.txtProfileName.Location = new System.Drawing.Point(166, 201);
+            this.txtProfileName.Location = new System.Drawing.Point(34, 0);
             this.txtProfileName.Name = "txtProfileName";
-            this.txtProfileName.Size = new System.Drawing.Size(266, 22);
+            this.txtProfileName.Size = new System.Drawing.Size(194, 22);
             this.txtProfileName.TabIndex = 1;
             // 
             // txtProfileEmail
             // 
-            this.txtProfileEmail.Location = new System.Drawing.Point(166, 251);
+            this.txtProfileEmail.Location = new System.Drawing.Point(34, 0);
             this.txtProfileEmail.Name = "txtProfileEmail";
-            this.txtProfileEmail.Size = new System.Drawing.Size(266, 22);
+            this.txtProfileEmail.Size = new System.Drawing.Size(194, 22);
             this.txtProfileEmail.TabIndex = 2;
             // 
             // dtpProfileBirthday
@@ -118,22 +122,42 @@
             this.btnLogOut.UseVisualStyleBackColor = true;
             this.btnLogOut.Click += new System.EventHandler(this.btnLogOut_Click);
             // 
+            // panelProfileName
+            // 
+            this.panelProfileName.Controls.Add(this.txtProfileName);
+            this.panelProfileName.Location = new System.Drawing.Point(166, 190);
+            this.panelProfileName.Name = "panelProfileName";
+            this.panelProfileName.Size = new System.Drawing.Size(266, 22);
+            this.panelProfileName.TabIndex = 13;
+            // 
+            // panelProfileEmail
+            // 
+            this.panelProfileEmail.Controls.Add(this.txtProfileEmail);
+            this.panelProfileEmail.Location = new System.Drawing.Point(166, 251);
+            this.panelProfileEmail.Name = "panelProfileEmail";
+            this.panelProfileEmail.Size = new System.Drawing.Size(266, 22);
+            this.panelProfileEmail.TabIndex = 14;
+            // 
             // ProfileControl
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.Controls.Add(this.panelProfileEmail);
+            this.Controls.Add(this.panelProfileName);
             this.Controls.Add(this.btnLogOut);
             this.Controls.Add(this.btnProfileUpdate);
             this.Controls.Add(this.lblProfileBirthday);
             this.Controls.Add(this.lblProfileEmail);
             this.Controls.Add(this.lblProfileName);
             this.Controls.Add(this.dtpProfileBirthday);
-            this.Controls.Add(this.txtProfileEmail);
-            this.Controls.Add(this.txtProfileName);
             this.Controls.Add(this.pictureBoxProfileImage);
             this.Name = "ProfileControl";
             this.Size = new System.Drawing.Size(654, 448);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxProfileImage)).EndInit();
+            this.panelProfileName.ResumeLayout(false);
+            this.panelProfileName.PerformLayout();
+            this.panelProfileEmail.ResumeLayout(false);
+            this.panelProfileEmail.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -150,5 +174,7 @@
         private System.Windows.Forms.Label lblProfileBirthday;
         private System.Windows.Forms.Button btnProfileUpdate;
         private System.Windows.Forms.Button btnLogOut;
+        private System.Windows.Forms.Panel panelProfileName;
+        private System.Windows.Forms.Panel panelProfileEmail;
     }
 }

@@ -21,12 +21,21 @@ namespace StudyBestie
 
         DataBaseManager dataBaseManager = new DataBaseManager();
 
+        DesignManager designManager = new DesignManager();
+
         
         public Main()
         {
             profileControl = new ProfileControl(this);
             InitializeComponent();
             ChangeControllers(homeControl);
+            designManager.formDesign(this);
+            panel1.BackColor = Color.Transparent;
+
+            designManager.mainButtonsDesign(btnProfile);
+            designManager.mainButtonsDesign(btnStatistics);
+            designManager.mainButtonsDesign(button1);
+
             
         }
 

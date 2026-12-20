@@ -11,6 +11,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Xml.Linq;
 using static System.Runtime.CompilerServices.RuntimeHelpers;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.Button;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement.Window;
 
 namespace StudyBestie
@@ -21,6 +22,8 @@ namespace StudyBestie
         private bool LogIn = false;
         private DataBaseManager dataBaseManager = new DataBaseManager();
         private string imagePath = "..\\..\\Resources\\waiting.gif";
+
+        private DesignManager designManager = new DesignManager();
         public Form1()
         {
             InitializeComponent();
@@ -31,6 +34,43 @@ namespace StudyBestie
             groupBoxSignUp.Visible = false;
             gbLogIn.Visible = false;
             pictureBox1.Image = Image.FromFile(imagePath);
+            designManager.formDesign(this);
+            lblWelcome.BackColor = Color.Transparent;
+            groupBoxSignUp.BackColor = Color.Transparent;
+            
+            gbLogIn.FlatStyle = FlatStyle.Flat;
+            gbLogIn.BackColor = Color.Transparent;
+            gbLogIn.ForeColor = Color.FromArgb(45, 45, 55);
+
+            /*------SignUp design --------*/
+            designManager.RoundedTextBoxDesign(panelSignUpName, 15);
+            designManager.RoundedTextBoxDesign(panelSignUpBirthday, 15);
+            designManager.RoundedTextBoxDesign(panelSignUpEmail, 15);
+            designManager.RoundedTextBoxDesign(panelSignUpPassword, 15);
+            designManager.RoundedTextBoxDesign(panelSignUpConfirmPassword, 15);
+            designManager.textBoxtDesign(txtEmail);
+            designManager.textBoxtDesign(txtName);
+            designManager.textBoxtDesign(txtPassword);
+            designManager.textBoxtDesign(txtPasswordConfirm);
+            designManager.labelDesign(lblDefaulPic);
+            designManager.labelDesign(lblSignUpBirthday);
+            designManager.labelDesign(lblSignUpName);
+            designManager.labelDesign(lblSignUpEmail);
+            designManager.labelDesign(lblSignUpPassword);
+            designManager.labelDesign(lblSignUpConfirmPassword);
+
+            
+
+
+            /*--------LogIn design--------*/
+            designManager.textBoxtDesign(txtLogInEmail);
+            designManager.textBoxtDesign(txtLogInPassword);
+            designManager.RoundedTextBoxDesign(panelLogInEmail, 15);
+            designManager.RoundedTextBoxDesign(panelLogInPassword, 15);
+            designManager.labelDesign(lblLogInEmail);
+            designManager.labelDesign(lblLogInPassword);
+
+
         }
 
         private void label1_Click(object sender, EventArgs e)
@@ -45,10 +85,8 @@ namespace StudyBestie
 
             btnLogIn.Visible = true;
             btnSignUp.Visible = true;
-            /*
-            Main mainForm = new Main();
-            mainForm.Show();
-            this.Hide();*/
+            
+            
         }
 
         private void btnLogIn_Click(object sender, EventArgs e)
@@ -58,6 +96,7 @@ namespace StudyBestie
             btnSignUp.Visible = false;
             
             gbLogIn.Visible = true;
+
         }
 
         private void btnSignUp_Click(object sender, EventArgs e)
@@ -215,6 +254,16 @@ namespace StudyBestie
                     MessageBox.Show("Password or Email is wrong");
                 }
             }
+        }
+
+        private void txtLogInEmail_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dtpBirthday_ValueChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

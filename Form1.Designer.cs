@@ -33,15 +33,9 @@
             this.btnLogIn = new System.Windows.Forms.Button();
             this.btnSignUp = new System.Windows.Forms.Button();
             this.groupBoxSignUp = new System.Windows.Forms.GroupBox();
-            this.gbLogIn = new System.Windows.Forms.GroupBox();
-            this.label7 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.btnLogInSubmit = new System.Windows.Forms.Button();
-            this.txtLogInPassword = new System.Windows.Forms.TextBox();
-            this.txtLogInEmail = new System.Windows.Forms.TextBox();
             this.lblDefaulPic = new System.Windows.Forms.Label();
             this.txtPasswordConfirm = new System.Windows.Forms.TextBox();
-            this.label5 = new System.Windows.Forms.Label();
+            this.lblSignUpConfirmPassword = new System.Windows.Forms.Label();
             this.btnSubmitSİgnUp = new System.Windows.Forms.Button();
             this.btnUploadImage = new System.Windows.Forms.Button();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
@@ -49,13 +43,33 @@
             this.txtPassword = new System.Windows.Forms.TextBox();
             this.txtEmail = new System.Windows.Forms.TextBox();
             this.txtName = new System.Windows.Forms.TextBox();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
+            this.lblSignUpPassword = new System.Windows.Forms.Label();
+            this.lblSignUpEmail = new System.Windows.Forms.Label();
+            this.lblSignUpBirthday = new System.Windows.Forms.Label();
+            this.lblSignUpName = new System.Windows.Forms.Label();
+            this.gbLogIn = new System.Windows.Forms.GroupBox();
+            this.lblLogInPassword = new System.Windows.Forms.Label();
+            this.lblLogInEmail = new System.Windows.Forms.Label();
+            this.btnLogInSubmit = new System.Windows.Forms.Button();
+            this.txtLogInEmail = new System.Windows.Forms.TextBox();
+            this.panelLogInEmail = new System.Windows.Forms.Panel();
+            this.panelLogInPassword = new System.Windows.Forms.Panel();
+            this.txtLogInPassword = new System.Windows.Forms.TextBox();
+            this.panelSignUpName = new System.Windows.Forms.Panel();
+            this.panelSignUpEmail = new System.Windows.Forms.Panel();
+            this.panelSignUpPassword = new System.Windows.Forms.Panel();
+            this.panelSignUpConfirmPassword = new System.Windows.Forms.Panel();
+            this.panelSignUpBirthday = new System.Windows.Forms.Panel();
             this.groupBoxSignUp.SuspendLayout();
-            this.gbLogIn.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.gbLogIn.SuspendLayout();
+            this.panelLogInEmail.SuspendLayout();
+            this.panelLogInPassword.SuspendLayout();
+            this.panelSignUpName.SuspendLayout();
+            this.panelSignUpEmail.SuspendLayout();
+            this.panelSignUpPassword.SuspendLayout();
+            this.panelSignUpConfirmPassword.SuspendLayout();
+            this.panelSignUpBirthday.SuspendLayout();
             this.SuspendLayout();
             // 
             // lblWelcome
@@ -104,80 +118,25 @@
             // 
             // groupBoxSignUp
             // 
+            this.groupBoxSignUp.Controls.Add(this.panelSignUpBirthday);
+            this.groupBoxSignUp.Controls.Add(this.panelSignUpEmail);
+            this.groupBoxSignUp.Controls.Add(this.panelSignUpPassword);
+            this.groupBoxSignUp.Controls.Add(this.panelSignUpConfirmPassword);
+            this.groupBoxSignUp.Controls.Add(this.panelSignUpName);
             this.groupBoxSignUp.Controls.Add(this.lblDefaulPic);
-            this.groupBoxSignUp.Controls.Add(this.txtPasswordConfirm);
-            this.groupBoxSignUp.Controls.Add(this.label5);
+            this.groupBoxSignUp.Controls.Add(this.lblSignUpConfirmPassword);
             this.groupBoxSignUp.Controls.Add(this.btnSubmitSİgnUp);
             this.groupBoxSignUp.Controls.Add(this.btnUploadImage);
             this.groupBoxSignUp.Controls.Add(this.pictureBox1);
-            this.groupBoxSignUp.Controls.Add(this.dtpBirthday);
-            this.groupBoxSignUp.Controls.Add(this.txtPassword);
-            this.groupBoxSignUp.Controls.Add(this.txtEmail);
-            this.groupBoxSignUp.Controls.Add(this.txtName);
-            this.groupBoxSignUp.Controls.Add(this.label4);
-            this.groupBoxSignUp.Controls.Add(this.label3);
-            this.groupBoxSignUp.Controls.Add(this.label2);
-            this.groupBoxSignUp.Controls.Add(this.label1);
+            this.groupBoxSignUp.Controls.Add(this.lblSignUpPassword);
+            this.groupBoxSignUp.Controls.Add(this.lblSignUpEmail);
+            this.groupBoxSignUp.Controls.Add(this.lblSignUpBirthday);
+            this.groupBoxSignUp.Controls.Add(this.lblSignUpName);
             this.groupBoxSignUp.Location = new System.Drawing.Point(38, 12);
             this.groupBoxSignUp.Name = "groupBoxSignUp";
             this.groupBoxSignUp.Size = new System.Drawing.Size(734, 417);
             this.groupBoxSignUp.TabIndex = 4;
             this.groupBoxSignUp.TabStop = false;
-            // 
-            // gbLogIn
-            // 
-            this.gbLogIn.Controls.Add(this.label7);
-            this.gbLogIn.Controls.Add(this.label6);
-            this.gbLogIn.Controls.Add(this.btnLogInSubmit);
-            this.gbLogIn.Controls.Add(this.txtLogInPassword);
-            this.gbLogIn.Controls.Add(this.txtLogInEmail);
-            this.gbLogIn.Location = new System.Drawing.Point(12, 0);
-            this.gbLogIn.Name = "gbLogIn";
-            this.gbLogIn.Size = new System.Drawing.Size(776, 450);
-            this.gbLogIn.TabIndex = 15;
-            this.gbLogIn.TabStop = false;
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(318, 162);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(67, 16);
-            this.label7.TabIndex = 4;
-            this.label7.Text = "Password";
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(330, 70);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(41, 16);
-            this.label6.TabIndex = 3;
-            this.label6.Text = "Email";
-            // 
-            // btnLogInSubmit
-            // 
-            this.btnLogInSubmit.Location = new System.Drawing.Point(232, 249);
-            this.btnLogInSubmit.Name = "btnLogInSubmit";
-            this.btnLogInSubmit.Size = new System.Drawing.Size(245, 74);
-            this.btnLogInSubmit.TabIndex = 2;
-            this.btnLogInSubmit.Text = "Log In";
-            this.btnLogInSubmit.UseVisualStyleBackColor = true;
-            this.btnLogInSubmit.Click += new System.EventHandler(this.btnLogInSubmit_Click);
-            // 
-            // txtLogInPassword
-            // 
-            this.txtLogInPassword.Location = new System.Drawing.Point(186, 193);
-            this.txtLogInPassword.Name = "txtLogInPassword";
-            this.txtLogInPassword.Size = new System.Drawing.Size(339, 22);
-            this.txtLogInPassword.TabIndex = 1;
-            // 
-            // txtLogInEmail
-            // 
-            this.txtLogInEmail.Location = new System.Drawing.Point(186, 103);
-            this.txtLogInEmail.Name = "txtLogInEmail";
-            this.txtLogInEmail.Size = new System.Drawing.Size(339, 22);
-            this.txtLogInEmail.TabIndex = 0;
             // 
             // lblDefaulPic
             // 
@@ -190,19 +149,19 @@
             // 
             // txtPasswordConfirm
             // 
-            this.txtPasswordConfirm.Location = new System.Drawing.Point(160, 221);
+            this.txtPasswordConfirm.Location = new System.Drawing.Point(10, 5);
             this.txtPasswordConfirm.Name = "txtPasswordConfirm";
             this.txtPasswordConfirm.Size = new System.Drawing.Size(165, 22);
             this.txtPasswordConfirm.TabIndex = 13;
             // 
-            // label5
+            // lblSignUpConfirmPassword
             // 
-            this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(25, 223);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(115, 16);
-            this.label5.TabIndex = 12;
-            this.label5.Text = "Confirm Password";
+            this.lblSignUpConfirmPassword.AutoSize = true;
+            this.lblSignUpConfirmPassword.Location = new System.Drawing.Point(25, 223);
+            this.lblSignUpConfirmPassword.Name = "lblSignUpConfirmPassword";
+            this.lblSignUpConfirmPassword.Size = new System.Drawing.Size(115, 16);
+            this.lblSignUpConfirmPassword.TabIndex = 12;
+            this.lblSignUpConfirmPassword.Text = "Confirm Password";
             // 
             // btnSubmitSİgnUp
             // 
@@ -237,72 +196,186 @@
             // dtpBirthday
             // 
             this.dtpBirthday.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpBirthday.Location = new System.Drawing.Point(160, 103);
+            this.dtpBirthday.Location = new System.Drawing.Point(10, 3);
             this.dtpBirthday.Name = "dtpBirthday";
             this.dtpBirthday.Size = new System.Drawing.Size(165, 22);
             this.dtpBirthday.TabIndex = 8;
+            this.dtpBirthday.ValueChanged += new System.EventHandler(this.dtpBirthday_ValueChanged);
             // 
             // txtPassword
             // 
-            this.txtPassword.Location = new System.Drawing.Point(160, 181);
+            this.txtPassword.Location = new System.Drawing.Point(10, 5);
             this.txtPassword.Name = "txtPassword";
             this.txtPassword.Size = new System.Drawing.Size(165, 22);
             this.txtPassword.TabIndex = 7;
             // 
             // txtEmail
             // 
-            this.txtEmail.Location = new System.Drawing.Point(160, 139);
+            this.txtEmail.Location = new System.Drawing.Point(10, 5);
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(165, 22);
             this.txtEmail.TabIndex = 5;
             // 
             // txtName
             // 
-            this.txtName.Location = new System.Drawing.Point(160, 64);
+            this.txtName.Location = new System.Drawing.Point(10, 5);
             this.txtName.Name = "txtName";
             this.txtName.Size = new System.Drawing.Size(165, 22);
             this.txtName.TabIndex = 4;
             // 
-            // label4
+            // lblSignUpPassword
             // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(73, 181);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(67, 16);
-            this.label4.TabIndex = 3;
-            this.label4.Text = "Password";
+            this.lblSignUpPassword.AutoSize = true;
+            this.lblSignUpPassword.Location = new System.Drawing.Point(73, 181);
+            this.lblSignUpPassword.Name = "lblSignUpPassword";
+            this.lblSignUpPassword.Size = new System.Drawing.Size(67, 16);
+            this.lblSignUpPassword.TabIndex = 3;
+            this.lblSignUpPassword.Text = "Password";
             // 
-            // label3
+            // lblSignUpEmail
             // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(99, 139);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(41, 16);
-            this.label3.TabIndex = 2;
-            this.label3.Text = "Email";
+            this.lblSignUpEmail.AutoSize = true;
+            this.lblSignUpEmail.Location = new System.Drawing.Point(99, 139);
+            this.lblSignUpEmail.Name = "lblSignUpEmail";
+            this.lblSignUpEmail.Size = new System.Drawing.Size(41, 16);
+            this.lblSignUpEmail.TabIndex = 2;
+            this.lblSignUpEmail.Text = "Email";
             // 
-            // label2
+            // lblSignUpBirthday
             // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(84, 103);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(56, 16);
-            this.label2.TabIndex = 1;
-            this.label2.Text = "Birthday";
+            this.lblSignUpBirthday.AutoSize = true;
+            this.lblSignUpBirthday.Location = new System.Drawing.Point(84, 103);
+            this.lblSignUpBirthday.Name = "lblSignUpBirthday";
+            this.lblSignUpBirthday.Size = new System.Drawing.Size(56, 16);
+            this.lblSignUpBirthday.TabIndex = 1;
+            this.lblSignUpBirthday.Text = "Birthday";
             // 
-            // label1
+            // lblSignUpName
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(96, 67);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(44, 16);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "Name";
+            this.lblSignUpName.AutoSize = true;
+            this.lblSignUpName.Location = new System.Drawing.Point(96, 67);
+            this.lblSignUpName.Name = "lblSignUpName";
+            this.lblSignUpName.Size = new System.Drawing.Size(44, 16);
+            this.lblSignUpName.TabIndex = 0;
+            this.lblSignUpName.Text = "Name";
+            // 
+            // gbLogIn
+            // 
+            this.gbLogIn.Controls.Add(this.panelLogInPassword);
+            this.gbLogIn.Controls.Add(this.panelLogInEmail);
+            this.gbLogIn.Controls.Add(this.lblLogInPassword);
+            this.gbLogIn.Controls.Add(this.lblLogInEmail);
+            this.gbLogIn.Controls.Add(this.btnLogInSubmit);
+            this.gbLogIn.Location = new System.Drawing.Point(12, 3);
+            this.gbLogIn.Name = "gbLogIn";
+            this.gbLogIn.Size = new System.Drawing.Size(776, 426);
+            this.gbLogIn.TabIndex = 15;
+            this.gbLogIn.TabStop = false;
+            // 
+            // lblLogInPassword
+            // 
+            this.lblLogInPassword.AutoSize = true;
+            this.lblLogInPassword.Location = new System.Drawing.Point(317, 162);
+            this.lblLogInPassword.Name = "lblLogInPassword";
+            this.lblLogInPassword.Size = new System.Drawing.Size(67, 16);
+            this.lblLogInPassword.TabIndex = 4;
+            this.lblLogInPassword.Text = "Password";
+            // 
+            // lblLogInEmail
+            // 
+            this.lblLogInEmail.AutoSize = true;
+            this.lblLogInEmail.Location = new System.Drawing.Point(330, 70);
+            this.lblLogInEmail.Name = "lblLogInEmail";
+            this.lblLogInEmail.Size = new System.Drawing.Size(41, 16);
+            this.lblLogInEmail.TabIndex = 3;
+            this.lblLogInEmail.Text = "Email";
+            // 
+            // btnLogInSubmit
+            // 
+            this.btnLogInSubmit.Location = new System.Drawing.Point(232, 249);
+            this.btnLogInSubmit.Name = "btnLogInSubmit";
+            this.btnLogInSubmit.Size = new System.Drawing.Size(245, 74);
+            this.btnLogInSubmit.TabIndex = 2;
+            this.btnLogInSubmit.Text = "Log In";
+            this.btnLogInSubmit.UseVisualStyleBackColor = true;
+            this.btnLogInSubmit.Click += new System.EventHandler(this.btnLogInSubmit_Click);
+            // 
+            // txtLogInEmail
+            // 
+            this.txtLogInEmail.Location = new System.Drawing.Point(30, 5);
+            this.txtLogInEmail.Name = "txtLogInEmail";
+            this.txtLogInEmail.Size = new System.Drawing.Size(290, 22);
+            this.txtLogInEmail.TabIndex = 0;
+            this.txtLogInEmail.TextChanged += new System.EventHandler(this.txtLogInEmail_TextChanged);
+            // 
+            // panelLogInEmail
+            // 
+            this.panelLogInEmail.Controls.Add(this.txtLogInEmail);
+            this.panelLogInEmail.Location = new System.Drawing.Point(186, 112);
+            this.panelLogInEmail.Name = "panelLogInEmail";
+            this.panelLogInEmail.Size = new System.Drawing.Size(339, 30);
+            this.panelLogInEmail.TabIndex = 5;
+            // 
+            // panelLogInPassword
+            // 
+            this.panelLogInPassword.Controls.Add(this.txtLogInPassword);
+            this.panelLogInPassword.Location = new System.Drawing.Point(186, 210);
+            this.panelLogInPassword.Name = "panelLogInPassword";
+            this.panelLogInPassword.Size = new System.Drawing.Size(339, 28);
+            this.panelLogInPassword.TabIndex = 6;
+            // 
+            // txtLogInPassword
+            // 
+            this.txtLogInPassword.Location = new System.Drawing.Point(30, 4);
+            this.txtLogInPassword.Name = "txtLogInPassword";
+            this.txtLogInPassword.Size = new System.Drawing.Size(290, 22);
+            this.txtLogInPassword.TabIndex = 0;
+            // 
+            // panelSignUpName
+            // 
+            this.panelSignUpName.Controls.Add(this.txtName);
+            this.panelSignUpName.Location = new System.Drawing.Point(146, 59);
+            this.panelSignUpName.Name = "panelSignUpName";
+            this.panelSignUpName.Size = new System.Drawing.Size(200, 27);
+            this.panelSignUpName.TabIndex = 16;
+            // 
+            // panelSignUpEmail
+            // 
+            this.panelSignUpEmail.Controls.Add(this.txtEmail);
+            this.panelSignUpEmail.Location = new System.Drawing.Point(146, 139);
+            this.panelSignUpEmail.Name = "panelSignUpEmail";
+            this.panelSignUpEmail.Size = new System.Drawing.Size(200, 27);
+            this.panelSignUpEmail.TabIndex = 17;
+            // 
+            // panelSignUpPassword
+            // 
+            this.panelSignUpPassword.Controls.Add(this.txtPassword);
+            this.panelSignUpPassword.Location = new System.Drawing.Point(146, 181);
+            this.panelSignUpPassword.Name = "panelSignUpPassword";
+            this.panelSignUpPassword.Size = new System.Drawing.Size(200, 27);
+            this.panelSignUpPassword.TabIndex = 17;
+            // 
+            // panelSignUpConfirmPassword
+            // 
+            this.panelSignUpConfirmPassword.Controls.Add(this.txtPasswordConfirm);
+            this.panelSignUpConfirmPassword.Location = new System.Drawing.Point(146, 214);
+            this.panelSignUpConfirmPassword.Name = "panelSignUpConfirmPassword";
+            this.panelSignUpConfirmPassword.Size = new System.Drawing.Size(200, 27);
+            this.panelSignUpConfirmPassword.TabIndex = 17;
+            // 
+            // panelSignUpBirthday
+            // 
+            this.panelSignUpBirthday.Controls.Add(this.dtpBirthday);
+            this.panelSignUpBirthday.Location = new System.Drawing.Point(146, 103);
+            this.panelSignUpBirthday.Name = "panelSignUpBirthday";
+            this.panelSignUpBirthday.Size = new System.Drawing.Size(200, 27);
+            this.panelSignUpBirthday.TabIndex = 17;
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoSize = true;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.gbLogIn);
             this.Controls.Add(this.groupBoxSignUp);
@@ -314,9 +387,22 @@
             this.Text = "Form1";
             this.groupBoxSignUp.ResumeLayout(false);
             this.groupBoxSignUp.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.gbLogIn.ResumeLayout(false);
             this.gbLogIn.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.panelLogInEmail.ResumeLayout(false);
+            this.panelLogInEmail.PerformLayout();
+            this.panelLogInPassword.ResumeLayout(false);
+            this.panelLogInPassword.PerformLayout();
+            this.panelSignUpName.ResumeLayout(false);
+            this.panelSignUpName.PerformLayout();
+            this.panelSignUpEmail.ResumeLayout(false);
+            this.panelSignUpEmail.PerformLayout();
+            this.panelSignUpPassword.ResumeLayout(false);
+            this.panelSignUpPassword.PerformLayout();
+            this.panelSignUpConfirmPassword.ResumeLayout(false);
+            this.panelSignUpConfirmPassword.PerformLayout();
+            this.panelSignUpBirthday.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -329,26 +415,33 @@
         private System.Windows.Forms.Button btnLogIn;
         private System.Windows.Forms.Button btnSignUp;
         private System.Windows.Forms.GroupBox groupBoxSignUp;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label lblSignUpPassword;
+        private System.Windows.Forms.Label lblSignUpEmail;
+        private System.Windows.Forms.Label lblSignUpBirthday;
+        private System.Windows.Forms.Label lblSignUpName;
         private System.Windows.Forms.DateTimePicker dtpBirthday;
         private System.Windows.Forms.TextBox txtPassword;
         private System.Windows.Forms.TextBox txtEmail;
         private System.Windows.Forms.TextBox txtName;
         private System.Windows.Forms.TextBox txtPasswordConfirm;
-        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label lblSignUpConfirmPassword;
         private System.Windows.Forms.Button btnSubmitSİgnUp;
         private System.Windows.Forms.Button btnUploadImage;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Label lblDefaulPic;
         private System.Windows.Forms.GroupBox gbLogIn;
-        private System.Windows.Forms.Label label7;
-        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Label lblLogInPassword;
+        private System.Windows.Forms.Label lblLogInEmail;
         private System.Windows.Forms.Button btnLogInSubmit;
-        private System.Windows.Forms.TextBox txtLogInPassword;
         private System.Windows.Forms.TextBox txtLogInEmail;
+        private System.Windows.Forms.Panel panelLogInEmail;
+        private System.Windows.Forms.Panel panelLogInPassword;
+        private System.Windows.Forms.TextBox txtLogInPassword;
+        private System.Windows.Forms.Panel panelSignUpBirthday;
+        private System.Windows.Forms.Panel panelSignUpEmail;
+        private System.Windows.Forms.Panel panelSignUpPassword;
+        private System.Windows.Forms.Panel panelSignUpConfirmPassword;
+        private System.Windows.Forms.Panel panelSignUpName;
     }
 }
 

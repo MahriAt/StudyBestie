@@ -25,6 +25,8 @@ namespace StudyBestie.HomeControllers
         private string folderPath = "..\\..\\Resources\\music";
         private string[] files;
         private int MusicId = 0;
+
+        private DesignManager designManager = new DesignManager();
         private string[] GetFiles()
         {
             string[] files = Directory.GetFiles(
@@ -50,6 +52,8 @@ namespace StudyBestie.HomeControllers
             flowLayoutPanel1.AutoScroll = true;
             flowLayoutPanel1.WrapContents = true;
             flowLayoutPanel1.FlowDirection = FlowDirection.LeftToRight;
+
+            designManager.flowLayoutPanelDesign(flowLayoutPanel1);
 
         }
         private void MusicControl_Load(object sender, EventArgs e)
@@ -135,14 +139,17 @@ namespace StudyBestie.HomeControllers
             Panel card = new Panel();
             card.Width = 250;
             card.Height = 30;
-            card.BorderStyle = BorderStyle.FixedSingle;
+            card.BorderStyle = BorderStyle.None;
             card.Margin = new Padding(10);
-            card.Padding = new Padding(10);
+            card.Padding = new Padding(5);
+            card.BackColor = Color.Transparent;
+
 
             // Note title
             Label lblTitle = new Label();
             lblTitle.Text = title;
-            lblTitle.Font = new Font("Arial", 10, FontStyle.Bold);
+            designManager.labelDesign(lblTitle);
+            //lblTitle.Font = new Font("Arial", 10, FontStyle.Bold);
             lblTitle.Location = new Point(10, 10);
             lblTitle.Size = new Size(240, 15);
 

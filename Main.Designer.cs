@@ -43,9 +43,9 @@
             // 
             // button1
             // 
-            this.button1.Location = new System.Drawing.Point(227, 398);
+            this.button1.Location = new System.Drawing.Point(88, 398);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(75, 23);
+            this.button1.Size = new System.Drawing.Size(80, 30);
             this.button1.TabIndex = 1;
             this.button1.Text = "Home";
             this.button1.UseVisualStyleBackColor = true;
@@ -53,9 +53,9 @@
             // 
             // btnStatistics
             // 
-            this.btnStatistics.Location = new System.Drawing.Point(386, 398);
+            this.btnStatistics.Location = new System.Drawing.Point(359, 398);
             this.btnStatistics.Name = "btnStatistics";
-            this.btnStatistics.Size = new System.Drawing.Size(75, 23);
+            this.btnStatistics.Size = new System.Drawing.Size(80, 30);
             this.btnStatistics.TabIndex = 3;
             this.btnStatistics.Text = "Statistics";
             this.btnStatistics.UseVisualStyleBackColor = true;
@@ -63,9 +63,9 @@
             // 
             // btnProfile
             // 
-            this.btnProfile.Location = new System.Drawing.Point(544, 398);
+            this.btnProfile.Location = new System.Drawing.Point(614, 398);
             this.btnProfile.Name = "btnProfile";
-            this.btnProfile.Size = new System.Drawing.Size(75, 23);
+            this.btnProfile.Size = new System.Drawing.Size(80, 30);
             this.btnProfile.TabIndex = 4;
             this.btnProfile.Text = "Profile";
             this.btnProfile.UseVisualStyleBackColor = true;

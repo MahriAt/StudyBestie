@@ -29,48 +29,18 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.btnPlay = new System.Windows.Forms.Button();
-            this.btnPauseMusic = new System.Windows.Forms.Button();
-            this.btnStopMusic = new System.Windows.Forms.Button();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.progressBar1 = new System.Windows.Forms.ProgressBar();
             this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
-            this.btnChooseFolder = new System.Windows.Forms.Button();
             this.lblCurrentSongTitle = new System.Windows.Forms.Label();
-            this.btnPrevSong = new System.Windows.Forms.Button();
             this.btnNextSong = new System.Windows.Forms.Button();
+            this.btnPrevSong = new System.Windows.Forms.Button();
+            this.btnChooseFolder = new System.Windows.Forms.Button();
+            this.btnPauseMusic = new System.Windows.Forms.Button();
+            this.btnPlay = new System.Windows.Forms.Button();
+            this.btnStopMusic = new System.Windows.Forms.Button();
             this.flowLayoutPanel1.SuspendLayout();
             this.SuspendLayout();
-            // 
-            // btnPlay
-            // 
-            this.btnPlay.Location = new System.Drawing.Point(235, 293);
-            this.btnPlay.Name = "btnPlay";
-            this.btnPlay.Size = new System.Drawing.Size(75, 23);
-            this.btnPlay.TabIndex = 4;
-            this.btnPlay.Text = "Play";
-            this.btnPlay.UseVisualStyleBackColor = true;
-            this.btnPlay.Click += new System.EventHandler(this.btnPlay_Click);
-            // 
-            // btnPauseMusic
-            // 
-            this.btnPauseMusic.Location = new System.Drawing.Point(154, 293);
-            this.btnPauseMusic.Name = "btnPauseMusic";
-            this.btnPauseMusic.Size = new System.Drawing.Size(75, 23);
-            this.btnPauseMusic.TabIndex = 5;
-            this.btnPauseMusic.Text = "Pause";
-            this.btnPauseMusic.UseVisualStyleBackColor = true;
-            this.btnPauseMusic.Click += new System.EventHandler(this.btnPauseMusic_Click);
-            // 
-            // btnStopMusic
-            // 
-            this.btnStopMusic.Location = new System.Drawing.Point(441, 229);
-            this.btnStopMusic.Name = "btnStopMusic";
-            this.btnStopMusic.Size = new System.Drawing.Size(75, 23);
-            this.btnStopMusic.TabIndex = 6;
-            this.btnStopMusic.Text = "Stop";
-            this.btnStopMusic.UseVisualStyleBackColor = true;
-            this.btnStopMusic.Click += new System.EventHandler(this.btnStopMusic_Click);
             // 
             // timer1
             // 
@@ -88,47 +58,80 @@
             this.flowLayoutPanel1.Controls.Add(this.btnChooseFolder);
             this.flowLayoutPanel1.Location = new System.Drawing.Point(24, 3);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(432, 260);
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(473, 219);
             this.flowLayoutPanel1.TabIndex = 8;
-            // 
-            // btnChooseFolder
-            // 
-            this.btnChooseFolder.Location = new System.Drawing.Point(3, 3);
-            this.btnChooseFolder.Name = "btnChooseFolder";
-            this.btnChooseFolder.Size = new System.Drawing.Size(129, 23);
-            this.btnChooseFolder.TabIndex = 0;
-            this.btnChooseFolder.Text = "Choose Folder";
-            this.btnChooseFolder.UseVisualStyleBackColor = true;
-            this.btnChooseFolder.Click += new System.EventHandler(this.btnChooseFolder_Click);
             // 
             // lblCurrentSongTitle
             // 
             this.lblCurrentSongTitle.AutoSize = true;
-            this.lblCurrentSongTitle.Location = new System.Drawing.Point(62, 272);
+            this.lblCurrentSongTitle.Location = new System.Drawing.Point(62, 266);
             this.lblCurrentSongTitle.Name = "lblCurrentSongTitle";
             this.lblCurrentSongTitle.Size = new System.Drawing.Size(15, 16);
             this.lblCurrentSongTitle.TabIndex = 9;
             this.lblCurrentSongTitle.Text = "--";
             // 
+            // btnNextSong
+            // 
+            this.btnNextSong.Image = global::StudyBestie.Properties.Resources.skip_next_25dp_FCA19D_FILL0_wght400_GRAD0_opsz24;
+            this.btnNextSong.Location = new System.Drawing.Point(346, 286);
+            this.btnNextSong.Name = "btnNextSong";
+            this.btnNextSong.Size = new System.Drawing.Size(75, 30);
+            this.btnNextSong.TabIndex = 11;
+            this.btnNextSong.UseVisualStyleBackColor = true;
+            this.btnNextSong.Click += new System.EventHandler(this.btnNextSong_Click);
+            // 
             // btnPrevSong
             // 
-            this.btnPrevSong.Location = new System.Drawing.Point(61, 293);
+            this.btnPrevSong.Image = global::StudyBestie.Properties.Resources.skip_previous_25dp_FCA19D_FILL0_wght400_GRAD0_opsz24;
+            this.btnPrevSong.Location = new System.Drawing.Point(61, 286);
             this.btnPrevSong.Name = "btnPrevSong";
-            this.btnPrevSong.Size = new System.Drawing.Size(75, 23);
+            this.btnPrevSong.Size = new System.Drawing.Size(75, 30);
             this.btnPrevSong.TabIndex = 10;
-            this.btnPrevSong.Text = "Previous";
             this.btnPrevSong.UseVisualStyleBackColor = true;
             this.btnPrevSong.Click += new System.EventHandler(this.btnPrevSong_Click);
             // 
-            // btnNextSong
+            // btnChooseFolder
             // 
-            this.btnNextSong.Location = new System.Drawing.Point(346, 293);
-            this.btnNextSong.Name = "btnNextSong";
-            this.btnNextSong.Size = new System.Drawing.Size(75, 23);
-            this.btnNextSong.TabIndex = 11;
-            this.btnNextSong.Text = "Next";
-            this.btnNextSong.UseVisualStyleBackColor = true;
-            this.btnNextSong.Click += new System.EventHandler(this.btnNextSong_Click);
+            this.btnChooseFolder.Image = global::StudyBestie.Properties.Resources.folder_open_25dp_FCA19D_FILL0_wght400_GRAD0_opsz24;
+            this.btnChooseFolder.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnChooseFolder.Location = new System.Drawing.Point(3, 3);
+            this.btnChooseFolder.Name = "btnChooseFolder";
+            this.btnChooseFolder.Size = new System.Drawing.Size(156, 33);
+            this.btnChooseFolder.TabIndex = 0;
+            this.btnChooseFolder.Text = "Choose Folder";
+            this.btnChooseFolder.UseVisualStyleBackColor = true;
+            this.btnChooseFolder.Click += new System.EventHandler(this.btnChooseFolder_Click);
+            // 
+            // btnPauseMusic
+            // 
+            this.btnPauseMusic.Image = global::StudyBestie.Properties.Resources.pause_25dp_FCA19D_FILL0_wght400_GRAD0_opsz24;
+            this.btnPauseMusic.Location = new System.Drawing.Point(190, 286);
+            this.btnPauseMusic.Name = "btnPauseMusic";
+            this.btnPauseMusic.Size = new System.Drawing.Size(45, 30);
+            this.btnPauseMusic.TabIndex = 5;
+            this.btnPauseMusic.UseVisualStyleBackColor = true;
+            this.btnPauseMusic.Click += new System.EventHandler(this.btnPauseMusic_Click);
+            // 
+            // btnPlay
+            // 
+            this.btnPlay.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.btnPlay.Image = global::StudyBestie.Properties.Resources.play_arrow_25dp_FCA19D_FILL0_wght400_GRAD0_opsz24;
+            this.btnPlay.Location = new System.Drawing.Point(241, 286);
+            this.btnPlay.Name = "btnPlay";
+            this.btnPlay.Size = new System.Drawing.Size(43, 30);
+            this.btnPlay.TabIndex = 4;
+            this.btnPlay.UseVisualStyleBackColor = true;
+            this.btnPlay.Click += new System.EventHandler(this.btnPlay_Click);
+            // 
+            // btnStopMusic
+            // 
+            this.btnStopMusic.Location = new System.Drawing.Point(402, 228);
+            this.btnStopMusic.Name = "btnStopMusic";
+            this.btnStopMusic.Size = new System.Drawing.Size(75, 23);
+            this.btnStopMusic.TabIndex = 6;
+            this.btnStopMusic.Text = "Stop";
+            this.btnStopMusic.UseVisualStyleBackColor = true;
+            this.btnStopMusic.Click += new System.EventHandler(this.btnStopMusic_Click);
             // 
             // MusicControl
             // 
@@ -155,7 +158,6 @@
         #endregion
         private System.Windows.Forms.Button btnPlay;
         private System.Windows.Forms.Button btnPauseMusic;
-        private System.Windows.Forms.Button btnStopMusic;
         private System.Windows.Forms.Timer timer1;
         private System.Windows.Forms.ProgressBar progressBar1;
         private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
@@ -163,5 +165,6 @@
         private System.Windows.Forms.Label lblCurrentSongTitle;
         private System.Windows.Forms.Button btnPrevSong;
         private System.Windows.Forms.Button btnNextSong;
+        private System.Windows.Forms.Button btnStopMusic;
     }
 }

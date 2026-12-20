@@ -16,12 +16,15 @@ namespace StudyBestie
         MusicControl musicControl = new MusicControl();
         SetTimerControl SetTimer;
         TimerControl timerControl;
+        private DesignManager designManager = new DesignManager();
 
         //HomeControllers.SetTimerControl setTimer = new SetTimerControl(this);
         public HomeControl()
         {
             InitializeComponent();
             SetTimer = new SetTimerControl(this);
+            designManager.buttonHomeControlDesign(btnNotes);
+            designManager.buttonHomeControlDesign(btnTimer);
 
         }
 

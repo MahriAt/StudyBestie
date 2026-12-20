@@ -29,27 +29,24 @@
         private void InitializeComponent()
         {
             this.txtHours = new System.Windows.Forms.TextBox();
-            this.txtMinutes = new System.Windows.Forms.TextBox();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.btnSetTimer = new System.Windows.Forms.Button();
             this.cbCategoryPick = new System.Windows.Forms.ComboBox();
             this.btnAddCategory = new System.Windows.Forms.Button();
+            this.panelSetTimerHours = new System.Windows.Forms.Panel();
+            this.panelSetTimerMinutes = new System.Windows.Forms.Panel();
+            this.txtMinutes = new System.Windows.Forms.TextBox();
+            this.panelSetTimerHours.SuspendLayout();
+            this.panelSetTimerMinutes.SuspendLayout();
             this.SuspendLayout();
             // 
             // txtHours
             // 
-            this.txtHours.Location = new System.Drawing.Point(154, 176);
+            this.txtHours.Location = new System.Drawing.Point(10, 6);
             this.txtHours.Name = "txtHours";
-            this.txtHours.Size = new System.Drawing.Size(65, 22);
+            this.txtHours.Size = new System.Drawing.Size(24, 22);
             this.txtHours.TabIndex = 0;
-            // 
-            // txtMinutes
-            // 
-            this.txtMinutes.Location = new System.Drawing.Point(263, 176);
-            this.txtMinutes.Name = "txtMinutes";
-            this.txtMinutes.Size = new System.Drawing.Size(65, 22);
-            this.txtMinutes.TabIndex = 1;
             // 
             // label1
             // 
@@ -98,19 +95,47 @@
             this.btnAddCategory.UseVisualStyleBackColor = true;
             this.btnAddCategory.Click += new System.EventHandler(this.btnAddCategory_Click);
             // 
+            // panelSetTimerHours
+            // 
+            this.panelSetTimerHours.Controls.Add(this.txtHours);
+            this.panelSetTimerHours.Location = new System.Drawing.Point(158, 170);
+            this.panelSetTimerHours.Name = "panelSetTimerHours";
+            this.panelSetTimerHours.Size = new System.Drawing.Size(43, 34);
+            this.panelSetTimerHours.TabIndex = 7;
+            // 
+            // panelSetTimerMinutes
+            // 
+            this.panelSetTimerMinutes.Controls.Add(this.txtMinutes);
+            this.panelSetTimerMinutes.Location = new System.Drawing.Point(275, 170);
+            this.panelSetTimerMinutes.Name = "panelSetTimerMinutes";
+            this.panelSetTimerMinutes.Size = new System.Drawing.Size(43, 34);
+            this.panelSetTimerMinutes.TabIndex = 8;
+            // 
+            // txtMinutes
+            // 
+            this.txtMinutes.Location = new System.Drawing.Point(10, 6);
+            this.txtMinutes.Name = "txtMinutes";
+            this.txtMinutes.Size = new System.Drawing.Size(24, 22);
+            this.txtMinutes.TabIndex = 0;
+            // 
             // SetTimerControl
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.Controls.Add(this.panelSetTimerMinutes);
+            this.Controls.Add(this.panelSetTimerHours);
             this.Controls.Add(this.btnAddCategory);
             this.Controls.Add(this.cbCategoryPick);
             this.Controls.Add(this.btnSetTimer);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
-            this.Controls.Add(this.txtMinutes);
-            this.Controls.Add(this.txtHours);
             this.Name = "SetTimerControl";
             this.Size = new System.Drawing.Size(539, 414);
+            this.Load += new System.EventHandler(this.SetTimerControl_Load);
+            this.panelSetTimerHours.ResumeLayout(false);
+            this.panelSetTimerHours.PerformLayout();
+            this.panelSetTimerMinutes.ResumeLayout(false);
+            this.panelSetTimerMinutes.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -119,11 +144,13 @@
         #endregion
 
         private System.Windows.Forms.TextBox txtHours;
-        private System.Windows.Forms.TextBox txtMinutes;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Button btnSetTimer;
         private System.Windows.Forms.ComboBox cbCategoryPick;
         private System.Windows.Forms.Button btnAddCategory;
+        private System.Windows.Forms.Panel panelSetTimerHours;
+        private System.Windows.Forms.Panel panelSetTimerMinutes;
+        private System.Windows.Forms.TextBox txtMinutes;
     }
 }

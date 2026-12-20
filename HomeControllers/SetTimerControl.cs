@@ -14,6 +14,7 @@ namespace StudyBestie.HomeControllers
     public partial class SetTimerControl : UserControl
     {
         DataBaseManager dataBaseManager = new DataBaseManager();
+        DesignManager designManager = new DesignManager();
         DataTable categories;
         DataTable colors;
         int hours = 0;
@@ -26,7 +27,12 @@ namespace StudyBestie.HomeControllers
             InitializeComponent();
             this.homeControl = homeControl;
 
-            
+
+            designManager.RoundedTextBoxDesign(panelSetTimerHours, 15);
+            designManager.RoundedTextBoxDesign(panelSetTimerMinutes, 15);
+            designManager.textBoxtDesign(txtHours);
+            designManager.textBoxtDesign(txtMinutes);
+
             categories = dataBaseManager.GetCategories();
             if (categories.Rows.Count > 0)
             {
@@ -104,6 +110,11 @@ namespace StudyBestie.HomeControllers
         private void btnAddCategory_Click(object sender, EventArgs e)
         {
             homeControl.ChangeControllers(new AddCategory(homeControl));
+        }
+
+        private void SetTimerControl_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

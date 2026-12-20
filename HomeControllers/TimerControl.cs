@@ -20,6 +20,7 @@ namespace StudyBestie.HomeControllers
         string category;
         bool paused = false;
         private HomeControl homeControl;
+        private DesignManager designManager = new DesignManager();
 
         public TimerControl(int hours, int minutes, string category, HomeControl homeControl)
         {
@@ -33,8 +34,15 @@ namespace StudyBestie.HomeControllers
             }
             this.category = category;
             InitializeComponent();
-            txtTimer.Text = minutes.ToString();
-            txtTimerHours.Text = hours.ToString();
+            designManager.lableTimerDesign(lblTimerMinutes);
+            designManager.lableTimerDesign(lblTimerHours);
+            designManager.lableTimerDesign(lblSecons);
+            designManager.buttonTimerDesign(btnRestart);
+            designManager.buttonTimerDesign(btnStop);
+            designManager.buttonTimerDesign(btnPause);
+            lblTimerHours.Text = hours.ToString();
+            lblTimerMinutes.Text = minutes.ToString();
+            
             timer1.Interval = 1000;
             timer1.Tick += Timer_Tick;
             this.homeControl = homeControl;
@@ -73,8 +81,9 @@ namespace StudyBestie.HomeControllers
                     hours += minutes / 60;
                     minutes %= 60;
                 }
-                txtTimer.Text = minutes.ToString();
-                txtTimerHours.Text = hours.ToString();
+                lblTimerHours.Text = hours.ToString();
+                lblTimerMinutes.Text = minutes.ToString();
+                
             }
             lblSecons.Text = seconsds.ToString();
 
@@ -121,16 +130,14 @@ namespace StudyBestie.HomeControllers
                 hours += minutes / 60;
                 minutes %= 60;
             }
-            txtTimer.Text = minutes.ToString();
-            txtTimerHours.Text = hours.ToString();
+            lblTimerHours.Text = hours.ToString();
+            lblTimerMinutes.Text = minutes.ToString();
+            
             lblSecons.Text = seconsds.ToString();
             timer1.Start();
         }
 
-        private void txtTimer_TextChanged(object sender, EventArgs e)
-        {
-
-        }
+       
 
         private void TimerControl_Load(object sender, EventArgs e)
         {

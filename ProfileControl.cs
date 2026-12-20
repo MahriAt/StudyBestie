@@ -14,6 +14,7 @@ namespace StudyBestie
     {
         private bool update = false;
         DataBaseManager dataBaseManager = new DataBaseManager();
+        DesignManager designManager = new DesignManager();
         Main main;
         public ProfileControl(Main main)
         {
@@ -22,6 +23,11 @@ namespace StudyBestie
             ProfileView();
             pictureBoxProfileImage.Image = Image.FromFile(CurrentUser.ImagePath);
 
+            designManager.RoundedTextBoxDesign(panelProfileEmail, 15);
+            designManager.RoundedTextBoxDesign(panelProfileName, 15);
+            designManager.textBoxtDesign(txtProfileEmail);
+            designManager.textBoxtDesign(txtProfileName);
+
         }
 
         private void ProfileView()
@@ -29,6 +35,8 @@ namespace StudyBestie
             txtProfileEmail.Text = CurrentUser.UserEmail;
             txtProfileName.Text = CurrentUser.UserName;
             dtpProfileBirthday.Value = CurrentUser.Birthday;
+
+
 
             txtProfileEmail.Enabled = false;
             txtProfileName.Enabled = false;
