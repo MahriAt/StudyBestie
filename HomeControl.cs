@@ -52,7 +52,7 @@ namespace StudyBestie
         public void SetTimerControllShow()
         {
             if(timerControl == null)
-                ChangeControllers(SetTimer);
+                ChangeControllers(new SetTimerControl(this));
             else
             {
                 ChangeControllers(timerControl);

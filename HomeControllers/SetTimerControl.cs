@@ -32,7 +32,16 @@ namespace StudyBestie.HomeControllers
             designManager.RoundedTextBoxDesign(panelSetTimerMinutes, 15);
             designManager.textBoxtDesign(txtHours);
             designManager.textBoxtDesign(txtMinutes);
+            designManager.functionButtonsDesign(btnSetTimer);
 
+            designManager.comboBoxDesign(cbCategoryPick);
+
+            LoadCategories();
+
+
+        }
+        public void LoadCategories()
+        {
             categories = dataBaseManager.GetCategories();
             if (categories.Rows.Count > 0)
             {
@@ -47,8 +56,6 @@ namespace StudyBestie.HomeControllers
                 cbCategoryPick.SelectedIndex = 0;
             }
             cbCategoryPick.DropDownStyle = ComboBoxStyle.DropDownList;
-
-
         }
         private bool ValidateTimer()
         {

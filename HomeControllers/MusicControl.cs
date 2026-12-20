@@ -54,6 +54,7 @@ namespace StudyBestie.HomeControllers
             flowLayoutPanel1.FlowDirection = FlowDirection.LeftToRight;
 
             designManager.flowLayoutPanelDesign(flowLayoutPanel1);
+            designManager.functionButtonsDesign(btnStopMusic);
 
         }
         private void MusicControl_Load(object sender, EventArgs e)

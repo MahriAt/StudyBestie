@@ -15,6 +15,7 @@ namespace StudyBestie.HomeControllers
         Label lblNONotes = new Label();
         DataTable data;
         DataBaseManager dataBaseManager = new DataBaseManager();
+        DesignManager designManager = new DesignManager();
         int updatingNoteId = -1;
         public NotesControl()
         {
@@ -23,6 +24,10 @@ namespace StudyBestie.HomeControllers
             ShowAllNotes();
             btnUpdate.Visible = false;
             btnBack.Visible = false;
+
+            designManager.functionButtonsDesign(btnBack);
+            designManager.functionButtonsDesign(btnSave);
+            designManager.functionButtonsDesign(btnWrite);
         }
 
         public void ShowAllNotes()
@@ -81,6 +86,7 @@ namespace StudyBestie.HomeControllers
             card.BorderStyle = BorderStyle.FixedSingle;
             card.Margin = new Padding(10);
             card.Padding = new Padding(10);
+            designManager.noteCardDesign(card);
 
             // Note title
             Label lblTitle = new Label();
@@ -88,20 +94,20 @@ namespace StudyBestie.HomeControllers
             lblTitle.Font = new Font("Arial", 10, FontStyle.Bold);
             lblTitle.Location = new Point(10, 10);
             lblTitle.Size = new Size(120, 15);
-
+            designManager.labelDesign(lblTitle);
             
 
             // Edit button
             Button btnEdit = new Button();
-            btnEdit.Text = "Edit";
             btnEdit.Location = new Point(140, 10);
             btnEdit.Size = new Size(30, 20);
+            btnEdit.Image = Image.FromFile("..\\..\\Resources\\edit.png");
 
             // Delete button
             Button btnDelete = new Button();
-            btnDelete.Text = "Delete";
             btnDelete.Location = new Point(180, 10);
             btnDelete.Size = new Size(30, 20);
+            btnDelete.Image = Image.FromFile("..\\..\\Resources\\delete.png");
 
             btnDelete.Click += (sender, e) => { dataBaseManager.DeleteNote(id); card.Visible = false; };
             lblTitle.Click += (sender, e) =>

@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections;
+using System.Collections.Generic;
 using System.Data;
 using System.Data.SQLite;
 using System.Drawing;
@@ -245,7 +246,83 @@ namespace StudyBestie
                 return statisticsTable;
             }
         }
+        public int TotalHours()
+        {
+            int hours = 0;
+            using(SQLiteConnection conn = new SQLiteConnection(cs))
+            {
+                try
+                {
+                    conn.Open();
+                    string sql = "SELECT SUM(TimerTime) FROM Timers WHERE UserId = " + CurrentUser.UserId;
+                    using(SQLiteCommand cmd = new SQLiteCommand(sql, conn))
+                    {
+                        hours = Convert.ToInt32(cmd.ExecuteScalar());
+                    }
+                }
+                catch(Exception ex)
+                {
+                    Console.WriteLine($"Error getting total Hours: {ex.Message}");
+                }
+            }
+            return hours;
+        }
 
+        public Dictionary<string, double> GetWeeklyStudyHours()
+        {
+            Dictionary<string, double> weeklyData = new Dictionary<string, double>();
+
+            DateTime today = DateTime.Today;
+
+            DateTime monday = today.AddDays(
+                -(((int)today.DayOfWeek + 6) % 7)
+            );
+
+            DateTime nextMonday = monday.AddDays(7);
+
+            // Initialize all weekdays with 0 hours
+            for (int i = 0; i < 7; i++)
+            {
+                string day = monday.AddDays(i).ToString("ddd");
+                weeklyData.Add(day, 0);
+            }
+
+            using (SQLiteConnection conn = new SQLiteConnection(cs))
+            {
+                conn.Open();
+
+                string sql = @"
+            SELECT date(Timers.TimerDate) AS StudyDate,
+                   SUM(Timers.TimerTime) / 60.0 AS TotalHours
+            FROM Timers
+            
+            WHERE UserId = @UserId
+              AND date(Timers.TimerDate) >= @StartDate
+              AND date(Timers.TimerDate) < @EndDate
+            GROUP BY date(Timers.TimerDate)";
+
+                using (SQLiteCommand cmd = new SQLiteCommand(sql, conn))
+                {
+                    cmd.Parameters.AddWithValue("@UserId", CurrentUser.UserId);
+                    cmd.Parameters.AddWithValue("@StartDate", monday.ToString("yyyy-MM-dd"));
+                    cmd.Parameters.AddWithValue("@EndDate", nextMonday.ToString("yyyy-MM-dd"));
+
+                    using (SQLiteDataReader reader = cmd.ExecuteReader())
+                    {
+                        while (reader.Read())
+                        {
+                            DateTime date = Convert.ToDateTime(reader["StudyDate"]);
+                            string day = date.ToString("ddd");
+
+                            weeklyData[day] = Math.Round(
+                                Convert.ToDouble(reader["TotalHours"]), 2);
+                        }
+                    }
+                }
+            }
+
+            return weeklyData;
+        }
         //------------- Notes -------------//
         public int InsertNote(string NoteTitle, string NoteText, DateTime NoteDate)
         {

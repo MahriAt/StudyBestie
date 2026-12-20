@@ -33,10 +33,10 @@
             this.label2 = new System.Windows.Forms.Label();
             this.btnSetTimer = new System.Windows.Forms.Button();
             this.cbCategoryPick = new System.Windows.Forms.ComboBox();
-            this.btnAddCategory = new System.Windows.Forms.Button();
             this.panelSetTimerHours = new System.Windows.Forms.Panel();
             this.panelSetTimerMinutes = new System.Windows.Forms.Panel();
             this.txtMinutes = new System.Windows.Forms.TextBox();
+            this.btnAddCategory = new System.Windows.Forms.Button();
             this.panelSetTimerHours.SuspendLayout();
             this.panelSetTimerMinutes.SuspendLayout();
             this.SuspendLayout();
@@ -85,16 +85,6 @@
             this.cbCategoryPick.TabIndex = 5;
             this.cbCategoryPick.SelectedIndexChanged += new System.EventHandler(this.cbCategoryPick_SelectedIndexChanged);
             // 
-            // btnAddCategory
-            // 
-            this.btnAddCategory.Location = new System.Drawing.Point(337, 107);
-            this.btnAddCategory.Name = "btnAddCategory";
-            this.btnAddCategory.Size = new System.Drawing.Size(75, 23);
-            this.btnAddCategory.TabIndex = 6;
-            this.btnAddCategory.Text = "+";
-            this.btnAddCategory.UseVisualStyleBackColor = true;
-            this.btnAddCategory.Click += new System.EventHandler(this.btnAddCategory_Click);
-            // 
             // panelSetTimerHours
             // 
             this.panelSetTimerHours.Controls.Add(this.txtHours);
@@ -117,6 +107,16 @@
             this.txtMinutes.Name = "txtMinutes";
             this.txtMinutes.Size = new System.Drawing.Size(24, 22);
             this.txtMinutes.TabIndex = 0;
+            // 
+            // btnAddCategory
+            // 
+            this.btnAddCategory.Image = global::StudyBestie.Properties.Resources.add_25dp_FCA19D_FILL0_wght400_GRAD0_opsz24;
+            this.btnAddCategory.Location = new System.Drawing.Point(353, 106);
+            this.btnAddCategory.Name = "btnAddCategory";
+            this.btnAddCategory.Size = new System.Drawing.Size(39, 34);
+            this.btnAddCategory.TabIndex = 6;
+            this.btnAddCategory.UseVisualStyleBackColor = true;
+            this.btnAddCategory.Click += new System.EventHandler(this.btnAddCategory_Click);
             // 
             // SetTimerControl
             // 

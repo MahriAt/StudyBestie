@@ -27,6 +27,8 @@ namespace StudyBestie
             designManager.RoundedTextBoxDesign(panelProfileName, 15);
             designManager.textBoxtDesign(txtProfileEmail);
             designManager.textBoxtDesign(txtProfileName);
+            designManager.functionButtonsDesign(btnProfileUpdate);
+            designManager.functionButtonsDesign(btnLogOut);
 
         }
 

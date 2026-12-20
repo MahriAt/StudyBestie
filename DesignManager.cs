@@ -25,9 +25,9 @@ namespace StudyBestie
         {
             btn.FlatStyle = FlatStyle.Flat;
             btn.FlatAppearance.BorderSize = 0;
-            btn.BackColor = Color.FromArgb(83, 137, 150);
+            btn.BackColor = Color.FromArgb(175, 105, 175);
             btn.ForeColor = Color.White;
-            btn.Size = new Size(80, 30);
+            btn.Size = new Size(100, 30);
             btn.Font = new Font("Ravie", 8, FontStyle.Regular);
             btn.Cursor = Cursors.Hand;
             RoundedButtonDesign(btn, 20);
@@ -79,11 +79,61 @@ namespace StudyBestie
             flowLayoutPanel.BackColor = Color.FromArgb(255, 255, 255);
             flowLayoutPanel.BorderStyle = BorderStyle.None;
         }
+
+        public void functionButtonsDesign(Button btn)
+        {
+            btn.FlatStyle = FlatStyle.Flat;
+            btn.FlatAppearance.BorderSize = 0;
+            btn.BackColor = Color.FromArgb(190, 175, 105, 175);
+            btn.ForeColor = Color.White;
+            btn.Size = new Size(60, 25);
+            btn.Font = new Font("High Tower Text", 8, FontStyle.Regular);
+            btn.Cursor = Cursors.Hand;
+            RoundedButtonDesign(btn, 20);
+            //High Tower Text
+        }
         public void buttonHomeControlDesign(Button btn)
         {
             
             //RoundedButtonDesign(btn, 50);
 
+        }
+
+        public void comboBoxDesign(ComboBox combo)
+        {
+            combo.Font = new Font("Segoe UI", 10, FontStyle.Regular);
+            combo.ForeColor = Color.FromArgb(60, 60, 70);
+            combo.BackColor = Color.FromArgb(245, 247, 250);
+
+            combo.FlatStyle = FlatStyle.Flat;
+            combo.DropDownStyle = ComboBoxStyle.DropDownList;
+            combo.Cursor = Cursors.Hand;
+
+            combo.Height = 35;
+        }
+
+        public void dateTimePickerDesign(DateTimePicker picker)
+        {
+            picker.Font = new Font("Segoe UI", 8, FontStyle.Regular);
+            picker.ForeColor = Color.FromArgb(245, 247, 250);
+            
+            picker.Format = DateTimePickerFormat.Custom;
+            picker.CustomFormat = "dd MMM, yyyy";
+
+            picker.CalendarForeColor = Color.FromArgb(245, 247, 250);
+            //picker.CalendarMonthBackground = Color.FromArgb(245, 247, 250);
+            picker.CalendarTitleBackColor = Color.FromArgb(230, 235, 245);
+            picker.CalendarTitleForeColor = Color.FromArgb(245, 247, 250);
+            picker.CalendarTrailingForeColor = Color.Gray;
+
+            picker.Cursor = Cursors.Hand;
+        }
+
+        public void noteCardDesign(Panel panel)
+        {
+            panel.BackColor = Color.Coral;
+            panel.BorderStyle = BorderStyle.None;
+            RoundedTextBoxDesign(panel, 15);
         }
         public void pieGraphDesign (Chart chart)
         {

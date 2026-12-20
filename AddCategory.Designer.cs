@@ -33,13 +33,15 @@
             this.colorDialog1 = new System.Windows.Forms.ColorDialog();
             this.btnAddCategory = new System.Windows.Forms.Button();
             this.btnColor = new System.Windows.Forms.Button();
+            this.panelCategoryName = new System.Windows.Forms.Panel();
+            this.panelCategoryName.SuspendLayout();
             this.SuspendLayout();
             // 
             // txtCategoryName
             // 
-            this.txtCategoryName.Location = new System.Drawing.Point(148, 87);
+            this.txtCategoryName.Location = new System.Drawing.Point(14, 4);
             this.txtCategoryName.Name = "txtCategoryName";
-            this.txtCategoryName.Size = new System.Drawing.Size(100, 22);
+            this.txtCategoryName.Size = new System.Drawing.Size(97, 22);
             this.txtCategoryName.TabIndex = 0;
             this.txtCategoryName.TextChanged += new System.EventHandler(this.txtCategoryName_TextChanged);
             // 
@@ -71,16 +73,26 @@
             this.btnColor.UseVisualStyleBackColor = true;
             this.btnColor.Click += new System.EventHandler(this.btnColor_Click);
             // 
+            // panelCategoryName
+            // 
+            this.panelCategoryName.Controls.Add(this.txtCategoryName);
+            this.panelCategoryName.Location = new System.Drawing.Point(122, 81);
+            this.panelCategoryName.Name = "panelCategoryName";
+            this.panelCategoryName.Size = new System.Drawing.Size(113, 22);
+            this.panelCategoryName.TabIndex = 4;
+            // 
             // AddCategory
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.Controls.Add(this.panelCategoryName);
             this.Controls.Add(this.btnColor);
             this.Controls.Add(this.btnAddCategory);
             this.Controls.Add(this.label1);
-            this.Controls.Add(this.txtCategoryName);
             this.Name = "AddCategory";
             this.Size = new System.Drawing.Size(392, 219);
+            this.panelCategoryName.ResumeLayout(false);
+            this.panelCategoryName.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -93,5 +105,6 @@
         private System.Windows.Forms.ColorDialog colorDialog1;
         private System.Windows.Forms.Button btnAddCategory;
         private System.Windows.Forms.Button btnColor;
+        private System.Windows.Forms.Panel panelCategoryName;
     }
 }

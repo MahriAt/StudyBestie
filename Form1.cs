@@ -42,6 +42,10 @@ namespace StudyBestie
             gbLogIn.BackColor = Color.Transparent;
             gbLogIn.ForeColor = Color.FromArgb(45, 45, 55);
 
+            txtLogInPassword.UseSystemPasswordChar = true;
+            txtPassword.UseSystemPasswordChar = true;
+            txtPasswordConfirm.UseSystemPasswordChar = true;
+
             /*------SignUp design --------*/
             designManager.RoundedTextBoxDesign(panelSignUpName, 15);
             designManager.RoundedTextBoxDesign(panelSignUpBirthday, 15);
@@ -58,6 +62,8 @@ namespace StudyBestie
             designManager.labelDesign(lblSignUpEmail);
             designManager.labelDesign(lblSignUpPassword);
             designManager.labelDesign(lblSignUpConfirmPassword);
+            designManager.functionButtonsDesign(btnUploadImage);
+            designManager.dateTimePickerDesign(dtpBirthday);
 
             
 
@@ -246,8 +252,10 @@ namespace StudyBestie
                 {
                     CurrentUser.SetUser(user);
                     Main mainForm = new Main();
-                    mainForm.Show();
                     this.Hide();
+                    mainForm.ShowDialog();
+                    this.Close();
+                    
                 }
                 else
                 {

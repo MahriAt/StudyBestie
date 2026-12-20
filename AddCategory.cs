@@ -14,6 +14,7 @@ namespace StudyBestie
     {
         DataBaseManager dataBaseManager = new DataBaseManager();
         HomeControl homeControl;
+        DesignManager designManager = new DesignManager();
         public AddCategory(HomeControl homeControl)
         {
             InitializeComponent();
@@ -24,6 +25,11 @@ namespace StudyBestie
             colorDialog1.SolidColorOnly = false;
             colorDialog1.Color = Color.Red;
             btnColor.BackColor = colorDialog1.Color;
+
+            designManager.labelDesign(label1);
+            designManager.functionButtonsDesign(btnAddCategory);
+            designManager.RoundedTextBoxDesign(panelCategoryName);
+            designManager.textBoxtDesign(txtCategoryName);
 
         }
 
